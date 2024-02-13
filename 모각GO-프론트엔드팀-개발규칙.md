@@ -1,11 +1,10 @@
 # 모각GO 프론트엔드 개발규칙
 
 ## 브랜치 전략
-<p>main ← dev ← `[prefix]#이슈번호`</p>
+main ← dev ← `[prefix]#이슈번호`
 
 ## prefix 목록
-<p>✨`vx.y.z`: dev ⇒ main 브랜치용 (예: `v0.1.0`)
-[참고 링크1](https://semver.org/lang/ko/), [참고 링크2](https://kiwinam.com/posts/33/version-naming/)
+✨`vx.y.z`: dev ⇒ main 브랜치용 (예: `v0.1.0`) [참고 링크1](https://semver.org/lang/ko), [참고 링크2](https://kiwinam.com/posts/33/version-naming/)
 
 init | 프로젝트 생성 및 초기 설정
 -- | --
@@ -89,7 +88,7 @@ utils
 </ul>
 
 ## 개발 컨벤션(규칙)
-1. 줄임말은 쓰지않는다. (ex. event => e)
+1. 줄임말은 쓰지않는다. (ex. `event` => `e`)
 2. 함수 export 방식 <code>선언 후 export</code>
 > <p>컴포넌트를 제외한 함수 선언 방식은 <code>const</code> 를 사용합니다.</p>
 > <p>🍞 vscode 단축키 <code>tsrfce</code></p>
