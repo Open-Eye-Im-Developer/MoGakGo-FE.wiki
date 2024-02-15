@@ -57,15 +57,15 @@ docs | README 수정
 │   ├── api
 │   └── main
 │       ├── page.tsx
-│       ├── _component
-│       ├── _util
-│       ├── _type
+│       ├── _components
+│       ├── _utils
+│       ├── _types
 │       └── _api
 │   └── mypage
 │       ├── page.tsx
-│       ├── _component
-│       ├── _util
-│       ├── _type
+│       ├── _components
+│       ├── _utils
+│       ├── _types
 │       └── _api
 └── public
 </code>
