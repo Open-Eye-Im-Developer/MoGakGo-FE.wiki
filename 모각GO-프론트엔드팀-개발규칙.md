@@ -83,7 +83,7 @@ utils
 ### 각 파일명 규칙
 <ul>
 <li>컴포넌트 → <code>컴포넌트 이름.tsx</code></li>
-<li>타입 → <code>컴포넌트 이름.types.ts</code></li>
+<li>타입 → <code>컴포넌트 이름.ts</code></li>
 <li>스타일 → <code>컴포넌트 이름.styles.ts</code></li>
 </ul>
 
